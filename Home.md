@@ -2,6 +2,10 @@ Justin Skweres, physics graduate student at the University of Tennessee, Knoxvil
 
 Presentations and Posters:
 
+SULI Poster, August 2022, ORNL: [Summer_2022_SULI_Poster_Skweres_Justin.pdf](https://github.com/user-attachments/files/28746222/Summer_2022_SULI_Poster_Skweres_Justin.pdf)
+
+Comprehensive Exam, February 18 2026, UTK: [Justin_Skweres_Comprehensive.pdf](https://github.com/user-attachments/files/28746023/Justin_Skweres_Comprehensive.pdf)
+ 
 APS 2026, March 15 2026, Denver Co: [APS.pptx](https://github.com/user-attachments/files/28745462/APS.pptx)
 
 APS Symposium, April 29 2026, ORNL: [APS.pptx](https://github.com/user-attachments/files/28745462/APS.pptx)
