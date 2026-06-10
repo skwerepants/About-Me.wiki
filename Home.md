@@ -4,7 +4,7 @@ Presentations and Posters:
 
 SULI Poster, August 2022, ORNL: [Summer_2022_SULI_Poster_Skweres_Justin.pdf](https://github.com/user-attachments/files/28746222/Summer_2022_SULI_Poster_Skweres_Justin.pdf)
 
-COHERENT Collaboration Meeting, November 2025, ORNL: [JSkweres_11-12_Collab.pptx](https://github.com/user-attachments/files/28746359/JSkweres_11-12_Collab.pptx)
+COHERENT Collaboration Meeting, November 12 2025, ORNL: [JSkweres_11-12_Collab.pptx](https://github.com/user-attachments/files/28746359/JSkweres_11-12_Collab.pptx)
 
 Comprehensive Exam, February 18 2026, UTK: [Justin_Skweres_Comprehensive.pdf](https://github.com/user-attachments/files/28746023/Justin_Skweres_Comprehensive.pdf)
  
