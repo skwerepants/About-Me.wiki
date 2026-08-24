@@ -18,4 +18,4 @@ COHERENT Collaboration Meeting, June 10 2026, ORNL: [JSkweres_6-10_Collab.pptx](
 
 Atoms to Applications Poster Session, June 15 2026, ORNL: [Atoms to Applications Poster.pdf](https://github.com/user-attachments/files/28745853/Atoms.to.Applications.Poster.pdf)
 
-Magnificent CEvNS, July 13 2026, Heidelberg Germany: TBD 
+Magnificent CEvNS, July 13 2026, Heidelberg Germany: [JustinSkweres_M7_Presentation.pptx](https://github.com/user-attachments/files/31390273/JustinSkweres_M7_Presentation.pptx)
